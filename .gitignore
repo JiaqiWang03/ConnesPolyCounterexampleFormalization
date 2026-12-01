@@ -1,0 +1,7 @@
+# Lake dependencies and compiled artifacts
+/.lake/
+
+# Local Python and macOS artifacts
+__pycache__/
+*.pyc
+.DS_Store

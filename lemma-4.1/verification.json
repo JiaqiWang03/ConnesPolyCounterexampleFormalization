@@ -1,0 +1,51 @@
+{
+  "lemma": "4.1",
+  "nonrepresentative_coefficient_budget": "238056328850089/288000000000000",
+  "compression": {
+    "verified": true,
+    "original_squares": 18326,
+    "compressed_squares": 3263,
+    "original_total_support_terms": 66743,
+    "compressed_total_support_terms": 17347,
+    "maximum_word_length": 2,
+    "maximum_integer_coefficient_digits": 12,
+    "maximum_weight_numerator_or_denominator_digits": 34,
+    "original_square_data_bytes": 1621577,
+    "compressed_square_data_bytes": 366400,
+    "equal_in_free_group_algebra": true,
+    "residual_polynomial_unchanged": true,
+    "Ccert": "238056328850089/144000000000000",
+    "source_sha256": "82f3074464fc4d9bb9c15f85253dbebd3f61760f509457b92c29b50f96cc3954",
+    "compressed_sha256": "db3412cff07156ad2ba015c7848099a7b1d87adddb53e16cd0b8120921b33e43",
+    "verification_uses_floating_point": false,
+    "scope": "Exact balanced compression; no claim of globally minimal SOS length."
+  },
+  "relations": {
+    "verified": true,
+    "scope": "Exact word reductions; pair with verify_k_certificate.py for the integer certificate lemma (lem:Kshort).",
+    "manuscript_relations_matched": true,
+    "permitted_relations": 15,
+    "residual_comparisons": 6764,
+    "canonical_targets": 945,
+    "individual_rewrite_steps": 4083,
+    "maximum_steps": 13,
+    "step_histogram": {
+      "1": 15,
+      "2": 165,
+      "3": 183,
+      "4": 195,
+      "5": 148,
+      "6": 109,
+      "7": 78,
+      "8": 22,
+      "9": 17,
+      "10": 8,
+      "11": 2,
+      "12": 1,
+      "13": 2
+    },
+    "certificate_sha256": "82f3074464fc4d9bb9c15f85253dbebd3f61760f509457b92c29b50f96cc3954",
+    "paths_sha256": "4bb9d5296ce9f0e3bebc236e4c2637cb923b3d4bfea5dd86c62409ebb2cd1f30",
+    "floating_point_used": false
+  }
+}
